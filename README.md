@@ -98,7 +98,7 @@ DB_HOST=host.docker.internal
 docker-compose up -d --build
 3. **Check the logs to ensure the database connection is successful:** docker logs sportmaster_api\
 **Accessing the Swagger UI**
-Since port 3000 might be occupied by other local services, we mapped the Docker container to port 3001 on your host machine. Open your browser and navigate to:
+Since port 3000 might be occupied by other local services, we mapped the Docker container to port 3001 on your host machine. Open your browser and navigate to: http://localhost:3000/api-docs/
 docker logs sportmaster_api
 **Swagger UI Screenshot**
-![The OpenAPI specification is located in the docs/openapi.yaml file and opens correctly in Swagger Editor.](image-1.png)
+![The OpenAPI specification is located in the docs/openapi.yaml file and opens correctly in Swagger Editor.]

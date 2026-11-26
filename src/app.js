@@ -17,7 +17,7 @@ app.use(
 app.use(cors());
 app.use(express.json());
 app.use(morgan('dev'));
-// http://localhost:3000/api-docs
+// http://localhost:3001/api-docs
 const swaggerDocument = YAML.load(path.join(__dirname, '../docs/openapi.yaml'));
 
 app.use(
